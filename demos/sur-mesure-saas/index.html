@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Northdesk — pilotage projets et équipes." />
+    <title>Northdesk — Tableau de bord</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar" aria-label="Navigation">
+        <div class="brand">North<span>desk</span></div>
+        <a href="index.html" aria-current="page">Vue d’ensemble</a>
+        <a href="projets.html">Projets</a>
+        <a href="equipe.html">Équipe</a>
+        <a href="analytics.html">Automatisations</a>
+      </aside>
+      <main class="main">
+        <div class="topbar">
+          <h1>Bonjour Thomas</h1>
+          <input class="search" type="search" placeholder="Rechercher un projet…" />
+        </div>
+
+        <div class="kpi-row">
+          <div class="kpi">
+            <label>Pipeline ce mois</label>
+            <strong>842 k€</strong>
+            <span class="delta">+12,4 % vs mois dernier</span>
+          </div>
+          <div class="kpi">
+            <label>Tâches en cours</label>
+            <strong>47</strong>
+            <span class="delta">18 à clôturer cette semaine</span>
+          </div>
+          <div class="kpi">
+            <label>Satisfaction NPS</label>
+            <strong>62</strong>
+            <span class="delta">+3 pts</span>
+          </div>
+          <div class="kpi">
+            <label>Intégrations API</label>
+            <strong>All green</strong>
+            <span class="delta">Dernière sync il y a 2 min</span>
+          </div>
+        </div>
+
+        <div class="chart-box">
+          <h2>Charge équipe (jours/homme)</h2>
+          <div class="bars" aria-hidden="true">
+            <div class="bar" style="height: 45%" data-chart-hover></div>
+            <div class="bar" style="height: 72%" data-chart-hover></div>
+            <div class="bar" style="height: 58%" data-chart-hover></div>
+            <div class="bar" style="height: 88%" data-chart-hover></div>
+            <div class="bar" style="height: 64%" data-chart-hover></div>
+            <div class="bar" style="height: 92%" data-chart-hover></div>
+            <div class="bar" style="height: 70%" data-chart-hover></div>
+          </div>
+          <div class="bar-labels">
+            <span>Lun</span><span>Mar</span><span>Mer</span><span>Jeu</span
+            ><span>Ven</span><span>Sam</span><span>Dim</span>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Projet</th>
+                <th>Chef de projet</th>
+                <th>Échéance</th>
+                <th>Statut</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Refonte portail clients — AXA</td>
+                <td>
+                  <img
+                    class="avatar"
+                    src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=64&q=80"
+                    alt=""
+                    width="32"
+                    height="32"
+                  />
+                  Julien M.
+                </td>
+                <td>18 avr.</td>
+                <td><span class="pill pill--prog">En cours</span></td>
+              </tr>
+              <tr>
+                <td>Migration data warehouse</td>
+                <td>
+                  <img
+                    class="avatar"
+                    src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=64&q=80"
+                    alt=""
+                    width="32"
+                    height="32"
+                  />
+                  Sarah K.
+                </td>
+                <td>02 mai</td>
+                <td><span class="pill pill--wait">Recette</span></td>
+              </tr>
+              <tr>
+                <td>API logistique — v3</td>
+                <td>
+                  <img
+                    class="avatar"
+                    src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=64&q=80"
+                    alt=""
+                    width="32"
+                    height="32"
+                  />
+                  Omar T.
+                </td>
+                <td>28 mar.</td>
+                <td><span class="pill pill--done">Livré</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </main>
+    </div>
+    <script src="../_shared/img-fallback.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Boulangerie artisanale — pains, viennoiseries et pâtisseries maison."
+    />
+    <title>Le Fournil du Marché — Boulangerie artisanale</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="logo" href="index.html">Le Fournil <span>du Marché</span></a>
+        <nav class="nav" aria-label="Navigation">
+          <a href="index.html" aria-current="page">Accueil</a>
+          <a href="a-propos.html">Notre maison</a>
+          <a href="patisseries.html">Pâtisseries</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero" aria-label="Bienvenue">
+      <div class="hero__bg" role="presentation"></div>
+      <div class="hero__content">
+        <h1>Pain au levain, four à pierre, passion du métier</h1>
+        <p>
+          Farines françaises, beurre AOP et recettes transmises depuis trois
+          générations. Votre boulangerie de quartier, du croissant du matin au
+          gâteau du week-end.
+        </p>
+        <a class="btn" href="patisseries.html">Découvrir la vitrine</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section__title reveal">Ce qui sort du four aujourd’hui</h2>
+      <p class="section__lead reveal">
+        Chaque nuit, nos boulangers pétrissent et cuison sur place. Pas de
+        surgelé, pas de semi-industriel — juste du bon goût.
+      </p>
+      <div class="grid-3">
+        <article class="card reveal">
+          <img
+            class="card__img"
+            src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80"
+            alt="Viennoiseries feuilletées sur plateau"
+            width="800"
+            height="600"
+            loading="lazy"
+          />
+          <div class="card__body">
+            <h3>Viennoiseries</h3>
+            <p>Croissants pur beurre, pains au chocolat, chaussons aux pommes.</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img
+            class="card__img"
+            src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=800&q=80"
+            alt="Baguettes tradition sur planche"
+            width="800"
+            height="600"
+            loading="lazy"
+          />
+          <div class="card__body">
+            <h3>Pains</h3>
+            <p>Tradition, campagne, céréales et spécialités du week-end.</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img
+            class="card__img"
+            src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=800&q=80"
+            alt="Éclair au chocolat et choux"
+            width="800"
+            height="600"
+            loading="lazy"
+          />
+          <div class="card__body">
+            <h3>Pâtisseries</h3>
+            <p>Entremets, tartes saisonnières et pièces sur commande.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 0">
+      <h2 class="section__title reveal">Horaires</h2>
+      <dl class="hours reveal">
+        <dt>Lundi — samedi</dt>
+        <dd>7h00 — 20h00</dd>
+        <dt>Dimanche</dt>
+        <dd>7h00 — 13h30</dd>
+      </dl>
+    </section>
+
+    <footer class="site-footer">
+      <p>
+        Le Fournil du Marché · 12 rue des Halles · 75002 Paris ·
+        <a href="tel:+33142385600">01 42 38 56 00</a>
+      </p>
+    </footer>
+    <script src="../_shared/img-fallback.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

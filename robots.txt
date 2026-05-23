@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://daannyy8.github.io/nos-offres-web/sitemap.xml

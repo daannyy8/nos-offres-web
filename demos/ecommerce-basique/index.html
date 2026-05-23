@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Soins capillaires professionnels — shampoings, masques, huiles."
+    />
+    <title>Lissé Atelier — Soins cheveux</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="top__inner">
+        <a class="logo" href="index.html">Lissé <span>Atelier</span></a>
+        <nav class="nav" aria-label="Boutique">
+          <a href="index.html" aria-current="page">Boutique</a>
+          <a href="panier.html" class="cart-link">
+            Panier <span class="cart-count" data-cart-count>0</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero__text">
+        <h1>Des cheveux plus forts, jour après jour</h1>
+        <p>
+          Formules sans sulfates, enrichies en kératine végétale et huiles
+          pressées à froid. Développées avec des coiffeurs — pensées pour votre
+          routine à la maison.
+        </p>
+      </div>
+      <div class="hero__visual">
+        <img
+          src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80"
+          alt="Soins capillaires en salon"
+          width="1000"
+          height="750"
+          loading="eager"
+        />
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Nos best-sellers</h2>
+      <div class="products">
+        <article class="product">
+          <img
+            class="product__img"
+            src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=600&q=80"
+            alt="Shampoing réparateur"
+            width="600"
+            height="600"
+            loading="lazy"
+          />
+          <div class="product__body">
+            <h3>Shampoing réparateur N°1</h3>
+            <p>Kératine végétale &amp; huile d’argan — cheveux abîmés et colorés.</p>
+            <div class="price">24,90 €</div>
+            <button
+              type="button"
+              class="btn-add"
+              data-add-cart
+              data-id="shampoing-1"
+              data-name="Shampoing réparateur N°1"
+              data-price="24.9"
+              data-img="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=200&q=80"
+            >
+              Ajouter au panier
+            </button>
+          </div>
+        </article>
+        <article class="product">
+          <img
+            class="product__img"
+            src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=600&q=80"
+            alt="Masque nourrissant"
+            width="600"
+            height="600"
+            loading="lazy"
+          />
+          <div class="product__body">
+            <h3>Masque fondant hydratant</h3>
+            <p>Beurre de karité &amp; aloe — nutrition profonde sans alourdir.</p>
+            <div class="price">32,00 €</div>
+            <button
+              type="button"
+              class="btn-add"
+              data-add-cart
+              data-id="masque-1"
+              data-name="Masque fondant hydratant"
+              data-price="32"
+              data-img="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=200&q=80"
+            >
+              Ajouter au panier
+            </button>
+          </div>
+        </article>
+        <article class="product">
+          <img
+            class="product__img"
+            src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=600&q=80"
+            alt="Huile sérum"
+            width="600"
+            height="600"
+            loading="lazy"
+          />
+          <div class="product__body">
+            <h3>Sérum huile de nuit</h3>
+            <p>Camélia &amp; ricin — pointes fourchues et brillance instantanée.</p>
+            <div class="price">28,50 €</div>
+            <button
+              type="button"
+              class="btn-add"
+              data-add-cart
+              data-id="serum-1"
+              data-name="Sérum huile de nuit"
+              data-price="28.5"
+              data-img="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=200&q=80"
+            >
+              Ajouter au panier
+            </button>
+          </div>
+        </article>
+        <article class="product">
+          <img
+            class="product__img"
+            src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80"
+            alt="Routine complète"
+            width="600"
+            height="600"
+            loading="lazy"
+          />
+          <div class="product__body">
+            <h3>Coffret routine 3 étapes</h3>
+            <p>Shampoing + masque + sérum — format voyage offert.</p>
+            <div class="price">69,00 €</div>
+            <button
+              type="button"
+              class="btn-add"
+              data-add-cart
+              data-id="coffret-1"
+              data-name="Coffret routine 3 étapes"
+              data-price="69"
+              data-img="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=200&q=80"
+            >
+              Ajouter au panier
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="footer">
+      Livraison offerte dès 45 € · Retours 30 jours · Service client 9h–18h
+    </footer>
+    <script src="../_shared/img-fallback.js" defer></script>
+    <script src="js/cart.js" defer></script>
+  </body>
+</html>
