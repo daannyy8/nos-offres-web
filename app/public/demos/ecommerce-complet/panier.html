@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Panier — Nordline</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+      .cart-page {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 2.5rem 1.5rem;
+      }
+      .line {
+        display: flex;
+        gap: 1rem;
+        padding: 1.25rem 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .line img {
+        width: 100px;
+        height: 130px;
+        object-fit: cover;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__inner">
+        <a class="brand" href="index.html">Nordline</a>
+        <nav class="nav-main" aria-label="Collections">
+          <a href="index.html">Collection</a>
+          <a href="catalogue.html">Nouveautés</a>
+          <a href="compte.html">Espace client</a>
+          <a href="admin.html">Admin</a>
+        </nav>
+        <div class="nav-tools">
+          <a href="panier.html" aria-current="page">Panier (<span data-nordline-count>0</span>)</a>
+        </div>
+      </div>
+    </header>
+
+    <div class="cart-page">
+      <h1 class="page-title" style="font-size: 1.5rem">Panier</h1>
+      <div id="cart-render"></div>
+    </div>
+
+    <footer class="footer">
+      <a href="index.html">Continuer les achats</a>
+    </footer>
+    <script src="../_shared/img-fallback.js" defer></script>
+    <script src="js/store.js" defer></script>
+    <script>
+      function render() {
+        var items = window.nordlineCart.items()
+        var el = document.getElementById('cart-render')
+        if (!items.length) {
+          el.innerHTML =
+            '<p style="color:#6b6b6b">Votre panier est vide.</p><p><a href="catalogue.html">Voir les nouveautés</a></p>'
+          return
+        }
+        var t = 0
+        var html = items
+          .map(function (i) {
+            t += i.price * i.qty
+            return (
+              '<div class="line"><img src="' +
+              i.img +
+              '" alt=""/><div style="flex:1"><strong>' +
+              i.name +
+              '</strong><br/><span style="color:#6b6b6b">' +
+              i.price +
+              ' € × ' +
+              i.qty +
+              '</span></div><strong>' +
+              (i.price * i.qty).toFixed(2) +
+              ' €</strong></div>'
+            )
+          })
+          .join('')
+        html +=
+          '<p style="text-align:right;font-size:1.2rem;margin-top:1.5rem">Total <strong>' +
+          t.toFixed(2) +
+          ' €</strong></p><button type="button" id="pay" style="width:100%;margin-top:1rem;padding:1rem;background:#111;color:#fff;border:none;font-size:0.75rem;letter-spacing:0.12em;text-transform:uppercase;cursor:pointer">Passer commande</button>'
+        el.innerHTML = html
+        var btn = document.getElementById('pay')
+        if (btn)
+          btn.addEventListener('click', function () {
+            window.nordlineCart.clear()
+            render()
+            alert('Merci — votre commande a été enregistrée. Email de confirmation envoyé.')
+          })
+      }
+      document.addEventListener('DOMContentLoaded', render)
+    </script>
+  </body>
+</html>

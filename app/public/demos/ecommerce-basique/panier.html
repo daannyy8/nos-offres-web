@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Panier — Lissé Atelier</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="top__inner">
+        <a class="logo" href="index.html">Lissé <span>Atelier</span></a>
+        <nav class="nav" aria-label="Boutique">
+          <a href="index.html">Boutique</a>
+          <a href="panier.html" class="cart-link" aria-current="page">
+            Panier <span class="cart-count" data-cart-count>0</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="page-cart">
+      <h1 style="margin: 0 0 0.5rem; font-size: 1.75rem">Votre panier</h1>
+      <p style="color: var(--muted); margin: 0 0 1.5rem">
+        Vérifiez vos articles puis renseignez la livraison et le paiement sécurisé.
+      </p>
+
+      <div id="panier-root"></div>
+
+      <div id="checkout-wrap" style="margin-top: 2rem">
+        <div class="checkout-steps">
+          <span class="is-active">1. Panier</span>
+          <span>2. Livraison</span>
+          <span>3. Paiement</span>
+        </div>
+
+        <form id="checkout-form">
+          <fieldset style="border: none; padding: 0; margin: 0">
+            <div class="form-block">
+              <h3 style="margin: 0 0 1rem; font-size: 1.05rem">Livraison</h3>
+              <label for="nom">Nom complet</label>
+              <input id="nom" name="nom" required autocomplete="name" />
+              <label for="addr">Adresse</label>
+              <input id="addr" name="addr" required autocomplete="street-address" />
+              <label for="cp">Code postal</label>
+              <input id="cp" name="cp" required autocomplete="postal-code" />
+              <label for="city">Ville</label>
+              <input id="city" name="city" required autocomplete="address-level2" />
+            </div>
+            <div class="form-block">
+              <h3 style="margin: 0 0 1rem; font-size: 1.05rem">Paiement</h3>
+              <label for="card">Numéro de carte</label>
+              <input
+                id="card"
+                name="card"
+                inputmode="numeric"
+                placeholder="4242 4242 4242 4242"
+                autocomplete="cc-number"
+              />
+              <label for="exp">Expiration</label>
+              <input id="exp" name="exp" placeholder="MM/AA" autocomplete="cc-exp" />
+            </div>
+            <button type="submit" class="btn-pay">Payer et valider la commande</button>
+          </fieldset>
+        </form>
+
+        <div
+          id="order-confirm"
+          hidden
+          class="form-block"
+          style="
+            margin-top: 1.5rem;
+            border: 2px solid #2e7d32;
+            background: #e8f5e9;
+            color: #1b5e20;
+          "
+        >
+          <strong>Commande confirmée.</strong> Un email récapitulatif vous a été
+          envoyé. Préparation sous 24h ouvrées.
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <a href="index.html">← Continuer les achats</a>
+    </footer>
+    <script src="../_shared/img-fallback.js" defer></script>
+    <script src="js/cart.js" defer></script>
+  </body>
+</html>

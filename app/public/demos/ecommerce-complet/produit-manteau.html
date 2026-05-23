@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manteau laine double face — Nordline</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+      .pdp {
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 2rem 1.5rem 4rem;
+        display: grid;
+        gap: 2.5rem;
+        grid-template-columns: 1fr 1fr;
+        align-items: start;
+      }
+      @media (max-width: 900px) {
+        .pdp {
+          grid-template-columns: 1fr;
+        }
+      }
+      .pdp__gallery img {
+        width: 100%;
+        aspect-ratio: 3/4;
+        object-fit: cover;
+      }
+      .pdp__thumbs {
+        display: flex;
+        gap: 0.5rem;
+        margin-top: 0.5rem;
+      }
+      .pdp__thumbs img {
+        width: 72px;
+        height: 96px;
+        object-fit: cover;
+        cursor: pointer;
+        opacity: 0.7;
+        transition: opacity 0.2s;
+      }
+      .pdp__thumbs img:hover {
+        opacity: 1;
+      }
+      .size-row {
+        display: flex;
+        gap: 0.5rem;
+        flex-wrap: wrap;
+        margin: 1rem 0;
+      }
+      .size {
+        min-width: 2.5rem;
+        padding: 0.5rem;
+        border: 1px solid #ccc;
+        text-align: center;
+        font-size: 0.8rem;
+        cursor: pointer;
+        transition: background 0.2s, border-color 0.2s;
+      }
+      .size:hover,
+      .size.is-on {
+        border-color: #111;
+        background: #111;
+        color: #fff;
+      }
+      .add-cart {
+        width: 100%;
+        padding: 1rem;
+        background: #111;
+        color: #fff;
+        border: none;
+        font-size: 0.75rem;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        cursor: pointer;
+        margin-top: 1rem;
+        transition: opacity 0.2s;
+      }
+      .add-cart:hover {
+        opacity: 0.85;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__inner">
+        <a class="brand" href="index.html">Nordline</a>
+        <nav class="nav-main" aria-label="Collections">
+          <a href="index.html">Collection</a>
+          <a href="catalogue.html">Nouveautés</a>
+          <a href="compte.html">Espace client</a>
+          <a href="admin.html">Admin</a>
+        </nav>
+        <div class="nav-tools">
+          <a href="panier.html">Panier (<span data-nordline-count>0</span>)</a>
+        </div>
+      </div>
+    </header>
+
+    <div class="pdp">
+      <div>
+        <img
+          id="main-img"
+          src="https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=900&q=80"
+          alt="Manteau laine"
+          width="900"
+          height="1200"
+        />
+        <div class="pdp__thumbs">
+          <img
+            src="https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=200&q=80"
+            alt=""
+            data-full="https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=900&q=80"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=200&q=80"
+            alt=""
+            data-full="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=80"
+          />
+        </div>
+      </div>
+      <div>
+        <p style="font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: #6b6b6b; margin: 0">Outerwear</p>
+        <h1 style="font-weight: 400; font-size: 1.75rem; margin: 0.5rem 0 1rem">
+          Manteau laine double face
+        </h1>
+        <p style="font-size: 1.25rem; margin: 0 0 1rem">349 €</p>
+        <p style="color: #6b6b6b; font-size: 0.95rem">
+          Coupe droite, revers larges, doublure viscose. Laine mérinos issue de
+          filières certifiées. Confection Portugal.
+        </p>
+        <p style="font-size: 0.85rem; color: #6b6b6b">Réf. NL-MT-26-04</p>
+        <div class="size-row" role="group" aria-label="Taille">
+          <span class="size is-on">34</span>
+          <span class="size">36</span>
+          <span class="size">38</span>
+          <span class="size">40</span>
+          <span class="size">42</span>
+        </div>
+        <button
+          type="button"
+          class="add-cart"
+          data-nordline-add
+          data-id="nl-mt-26"
+          data-name="Manteau laine double face"
+          data-price="349"
+          data-img="https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=200&q=80"
+        >
+          Ajouter au panier
+        </button>
+        <p style="margin-top: 1.5rem; font-size: 0.8rem; color: #6b6b6b">
+          Retours 30 jours · Paiement fractionné disponible au checkout
+        </p>
+      </div>
+    </div>
+
+    <footer class="footer">Nordline</footer>
+    <script src="../_shared/img-fallback.js" defer></script>
+    <script src="js/store.js" defer></script>
+    <script>
+      document.querySelectorAll('.pdp__thumbs img').forEach(function (t) {
+        t.addEventListener('click', function () {
+          var m = document.getElementById('main-img')
+          if (m && t.getAttribute('data-full')) m.src = t.getAttribute('data-full')
+        })
+      })
+      document.querySelectorAll('.size').forEach(function (s) {
+        s.addEventListener('click', function () {
+          document.querySelectorAll('.size').forEach(function (x) {
+            x.classList.remove('is-on')
+          })
+          s.classList.add('is-on')
+        })
+      })
+    </script>
+  </body>
+</html>

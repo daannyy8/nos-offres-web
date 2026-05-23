@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Administration — Nordline</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="admin-layout">
+      <aside class="admin-nav" aria-label="Admin">
+        <a href="index.html" style="font-weight: 600; margin-bottom: 1rem; display: block"
+          >← Boutique</a
+        >
+        <a href="admin.html" aria-current="page">Vue d’ensemble</a>
+        <a href="admin.html#cmd">Commandes</a>
+        <a href="admin.html#promo">Promotions</a>
+        <a href="catalogue.html">Catalogue</a>
+      </aside>
+      <main class="admin-main">
+        <h1 style="font-weight: 400; font-size: 1.5rem; margin: 0 0 2rem">
+          Tableau de bord
+        </h1>
+        <div class="stat-grid">
+          <div class="stat">
+            <strong>128 400 €</strong>
+            <span>CA 30 derniers jours</span>
+          </div>
+          <div class="stat">
+            <strong>1 842</strong>
+            <span>Commandes</span>
+          </div>
+          <div class="stat">
+            <strong>3,2 %</strong>
+            <span>Taux de retour</span>
+          </div>
+          <div class="stat">
+            <strong>2,1 %</strong>
+            <span>Panier moyen vs N-1</span>
+          </div>
+        </div>
+
+        <h2 id="cmd" style="font-size: 1rem; margin: 2rem 0 1rem">Dernières commandes</h2>
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Réf.</th>
+              <th>Client</th>
+              <th>Montant</th>
+              <th>Statut</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>NL-4901</td>
+              <td>M. Dubois</td>
+              <td>349 €</td>
+              <td><span class="badge--ship badge">Préparation</span></td>
+            </tr>
+            <tr>
+              <td>NL-4900</td>
+              <td>C. Martin</td>
+              <td>512 €</td>
+              <td><span class="badge">Expédiée</span></td>
+            </tr>
+            <tr>
+              <td>NL-4899</td>
+              <td>S. Leroy</td>
+              <td>189 €</td>
+              <td><span class="badge">Expédiée</span></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2 id="promo" style="font-size: 1rem; margin: 2rem 0 1rem">Campagnes actives</h2>
+        <div class="account-box">
+          <strong>HIVER26</strong> — -15 % dès 200 € · fin 31/03 · 1 240 usages
+        </div>
+      </main>
+    </div>
+    <script src="../_shared/img-fallback.js" defer></script>
+    <script src="js/store.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Automatisations — Northdesk</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar" aria-label="Navigation">
+        <div class="brand">North<span>desk</span></div>
+        <a href="index.html">Vue d’ensemble</a>
+        <a href="projets.html">Projets</a>
+        <a href="equipe.html">Équipe</a>
+        <a href="analytics.html" aria-current="page">Automatisations</a>
+      </aside>
+      <main class="main">
+        <h1 style="margin: 0 0 0.5rem; font-size: 1.35rem">Workflows &amp; intégrations</h1>
+        <p style="color: var(--muted); margin: 0 0 1.5rem; max-width: 52rem">
+          Scénarios déclenchés par webhooks : synchronisation CRM, création de tickets
+          Jira, envoi Slack, rapports planifiés. Les connecteurs sont configurés côté
+          paramètres (OAuth2, clés API rotatives).
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Workflow</th>
+                <th>Déclencheur</th>
+                <th>Dernière exécution</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Lead → Salesforce + email nurture</td>
+                <td>Webhook formulaire site</td>
+                <td>Il y a 4 min</td>
+                <td><span class="pill pill--done">Actif</span></td>
+              </tr>
+              <tr>
+                <td>Contrat signé → provisioning environnement</td>
+                <td>DocuSign completed</td>
+                <td>Hier 17:42</td>
+                <td><span class="pill pill--done">Actif</span></td>
+              </tr>
+              <tr>
+                <td>Export BI hebdo → S3 + notification Teams</td>
+                <td>Cron 0 7 * * 1</td>
+                <td>Lun 07:00</td>
+                <td><span class="pill pill--prog">Planifié</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="chart-box" style="margin-top: 1.5rem">
+          <h2>Volume d’événements / h (API gateway)</h2>
+          <div class="bars" aria-hidden="true">
+            <div class="bar" style="height: 30%"></div>
+            <div class="bar" style="height: 55%"></div>
+            <div class="bar" style="height: 40%"></div>
+            <div class="bar" style="height: 75%"></div>
+            <div class="bar" style="height: 62%"></div>
+            <div class="bar" style="height: 48%"></div>
+            <div class="bar" style="height: 85%"></div>
+            <div class="bar" style="height: 52%"></div>
+          </div>
+          <div class="bar-labels">
+            <span>0h</span><span>3h</span><span>6h</span><span>9h</span
+            ><span>12h</span><span>15h</span><span>18h</span><span>21h</span>
+          </div>
+        </div>
+      </main>
+    </div>
+    <script src="../_shared/img-fallback.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

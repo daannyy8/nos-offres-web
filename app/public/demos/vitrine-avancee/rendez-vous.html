@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rendez-vous — Mécanique Perrin</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="logo" href="index.html">Mécanique <em>Perrin</em></a>
+        <nav class="nav" aria-label="Navigation">
+          <a href="index.html">Accueil</a>
+          <a href="services.html">Services</a>
+          <a href="rendez-vous.html" aria-current="page">Rendez-vous</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="section" style="padding-top: 2.5rem">
+      <h1 class="section__title reveal">Planifier l’atelier</h1>
+      <p class="section__lead reveal">
+        Choisissez un créneau d’accueil véhicule. Un conseiller vous rappelle pour
+        confirmer la nature de l’intervention et la durée estimée.
+      </p>
+
+      <div class="booking reveal">
+        <h2>Votre réservation</h2>
+        <form id="rdv-form">
+          <input type="hidden" id="slot-value" name="creneau" value="" />
+          <div class="form-row">
+            <label for="date">Date souhaitée</label>
+            <input id="date" name="date" type="date" required />
+          </div>
+          <div class="form-row">
+            <label>Créneau d’arrivée</label>
+            <div class="slots" role="group" aria-label="Créneaux">
+              <button type="button" class="slot" data-time="08:30">08:30</button>
+              <button type="button" class="slot" data-time="10:00">10:00</button>
+              <button type="button" class="slot" data-time="11:30">11:30</button>
+              <button type="button" class="slot" data-time="14:00">14:00</button>
+              <button type="button" class="slot" data-time="16:00">16:00</button>
+            </div>
+          </div>
+          <div class="form-row">
+            <label for="vehicule">Véhicule (marque, modèle, immat.)</label>
+            <input
+              id="vehicule"
+              name="vehicule"
+              type="text"
+              required
+              placeholder="Ex. Peugeot 308 · AB-123-CD"
+              autocomplete="off"
+            />
+          </div>
+          <div class="form-row">
+            <label for="motif">Motif</label>
+            <select id="motif" name="motif" required>
+              <option value="">— Choisir —</option>
+              <option value="revision">Révision / vidange</option>
+              <option value="diag">Diagnostic / voyant</option>
+              <option value="pneus">Pneumatiques</option>
+              <option value="carro">Carrosserie / pare-brise</option>
+              <option value="autre">Autre</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="tel">Téléphone</label>
+            <input id="tel" name="tel" type="tel" required autocomplete="tel" />
+          </div>
+          <div class="form-row">
+            <label for="note">Précisions</label>
+            <textarea id="note" name="note" rows="3"></textarea>
+          </div>
+          <button type="submit" class="btn" style="width: 100%; justify-content: center">
+            Valider la demande
+          </button>
+          <p id="rdv-success" class="booking-success" role="status">
+            C’est noté — nous vous confirmons ce rendez-vous par SMS sous quelques
+            minutes.
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>Besoin urgent ? <a href="tel:+33478901234">04 78 90 12 34</a></p>
+    </footer>
+    <script src="../_shared/img-fallback.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
